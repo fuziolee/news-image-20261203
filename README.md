@@ -1,8 +1,8 @@
 # The World Today — 3 December 2026
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-news--image--20261203-blue)](https://make.fun/bounty/news-image-20261203)
-[![Prize $100](https://img.shields.io/badge/prize-%24100-green)](https://make.fun/bounty/news-image-20261203)
-[![Deadline 5 Dec 2026](https://img.shields.io/badge/deadline-5_Dec_2026-red)](https://make.fun/bounty/news-image-20261203)
+[![event](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/fuziolee/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/fuziolee/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203)
 
 One day of world news, one picture: a dense newspaper front page summing up
 Thursday 3 December 2026 — 50 stories across 7 regions, a UTC timeline, a
