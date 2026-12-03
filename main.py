@@ -13,7 +13,6 @@ byte-deterministic: same input, same PNG bytes, every run.
 
 import os
 import struct
-import sys
 import zlib
 
 W, H = 1024, 1024
